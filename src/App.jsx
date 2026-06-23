@@ -1,8 +1,8 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Login from "./Login";
-import Signup from "./Signup";
-import Pannel from "./component/Admin/pannel";
-import Dashboard from "./component/Admin/dashboard";
+import Login from "./login";
+import Signup from "./signup";
+import Pannel from "./component/Admin/Pannel";
+import Dashboard from "./component/Admin/Dashboard";
 import Employees from "./component/Admin/Employees";
 
 
