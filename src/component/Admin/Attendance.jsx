@@ -1,6 +1,9 @@
-export default function Attenadnce() {
+import { Outlet } from "react-router-dom";
+
+export default function Attendance() {
   return (
     <main className="space-y-6">
+      {/* Header Section */}
       <section className="rounded-3xl bg-white p-6 shadow-sm">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
@@ -8,8 +11,7 @@ export default function Attenadnce() {
               Employee Attendance
             </h2>
             <p className="mt-2 text-sm text-slate-500">
-              Review daily attendance, exceptions, and shift status for your
-              team.
+              Review daily attendance, exceptions, and shift status for your team.
             </p>
           </div>
           <div className="rounded-2xl bg-slate-50 px-4 py-2 text-sm text-slate-700">
@@ -18,6 +20,7 @@ export default function Attenadnce() {
         </div>
       </section>
 
+      {/* Stats Section */}
       <section className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <div className="rounded-3xl bg-white p-6 shadow-sm">
           <h4 className="text-sm font-medium text-slate-500">
@@ -39,6 +42,7 @@ export default function Attenadnce() {
         </div>
       </section>
 
+      {/* Filters and Table Section */}
       <section className="rounded-3xl bg-white p-6 shadow-sm">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
